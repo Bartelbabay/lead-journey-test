@@ -10,7 +10,7 @@
    * `php artisan schedule:work` - Starts scheduler in debug mode (To make scheduled task daily-sales works in debug mode)
    * `php artisan queue:work` - Starts queue daemon to send notifications about some product going out of stock
 
-Then you could navigate to http://127.0.0.1 into your browser
+Then you could navigate to http://127.0.0.1:8000 into your browser
 Standard credentials:
 * email: `admin@example.com`
 * password `password`
