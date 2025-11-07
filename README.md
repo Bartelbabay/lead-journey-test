@@ -11,6 +11,7 @@
    * `php artisan queue:work` - Starts queue daemon to send notifications about some product going out of stock
 
 Then you could navigate to http://127.0.0.1:8000 into your browser
+
 Standard credentials:
 * email: `admin@example.com`
 * password `password`
